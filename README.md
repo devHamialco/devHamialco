@@ -1,92 +1,93 @@
 <div align="center">
-  <img src="./assets/banner.jpeg" alt="Miriam Alanis — devHamialco | Software Engineering Banner" width="100%" />
+  <img src="./assets/banner.jpeg" alt="Miriam Alanis — devHamialco | Ingeniería de Software" width="100%" />
 
   <br />
 
-  [![Email](https://img.shields.io/badge/Email-dev.hamialco%40gmail.com-00B4D8?style=for-the-badge&logo=gmail&logoColor=white)](mailto:dev.hamialco@gmail.com)
-  [![Location](https://img.shields.io/badge/Location-Mazatl%C3%A1n%2C%20MX-0A192F?style=for-the-badge&logo=googlemaps&logoColor=00B4D8)](https://github.com/devHamialco)
-  [![Degree](https://img.shields.io/badge/B.S._Software_Engineering-UAdeO-0077B6?style=for-the-badge&logo=academia&logoColor=white)](https://github.com/devHamialco)
-  [![Focus](https://img.shields.io/badge/Focus-Architecture_%E2%80%A2_Compilers_%E2%80%A2_Multi--Agent_Systems-03045E?style=for-the-badge)](#engineering-philosophy)
+  [![Correo](https://img.shields.io/badge/Correo-dev.hamialco%40gmail.com-00B4D8?style=for-the-badge&logo=gmail&logoColor=white)](mailto:dev.hamialco@gmail.com)
+  [![Ubicación](https://img.shields.io/badge/Ubicaci%C3%B3n-Mazatl%C3%A1n%2C%20MX-0A192F?style=for-the-badge&logo=googlemaps&logoColor=00B4D8)](https://github.com/devHamialco)
+  [![Carrera](https://img.shields.io/badge/Ingenier%C3%ADa_de_Software-UAdeO-0077B6?style=for-the-badge&logo=academia&logoColor=white)](https://github.com/devHamialco)
+  [![Enfoque](https://img.shields.io/badge/Enfoque-Arquitectura_%E2%80%A2_Compiladores_%E2%80%A2_Sistemas_Multiagente-03045E?style=for-the-badge)](#filosofía-de-ingeniería)
 </div>
 
 ---
 
-### Hi, I'm **Miriam Alanis** (`@devHamialco`)
+### Hola, soy **Miriam Alanis** (`@devHamialco`)
 
-**Software Engineering Undergraduate** specializing in **Commercial & Entertainment Software Products** at *Universidad Autónoma de Occidente (UAdeO)*.
+Estudiante de **Ingeniería de Software** con acentuación en **Desarrollo de Productos de Software Comercial y de Entretenimiento** en la *Universidad Autónoma de Occidente (UAdeO)*.
 
-> **Engineering beyond prompt crafting:** Anyone can ask an LLM to generate a snippet; **Software Engineers design deterministic architectures, formal specifications (`SRS`, `SAD`, `STP`), compilers, relational transactions, and verifiable multi-agent workflows** that hold up in production.
-
----
-
-## Engineering Philosophy
-
-My work sits at the intersection of **formal computer science foundations** and **modern full-stack, mobile, and interactive product engineering**:
-
-- **Architecture & Formal Design First:** Clean/Layered Architecture, MVVM with unidirectional `StateFlow`, C4 architectural modeling, OpenAPI contracts, and documented ADRs before writing implementation code.
-- **Systems & Language Internals:** Lexing, AST parsing, semantic analysis, custom bytecode generation, stack-based virtual machines, and `60 Hz` deterministic simulation loops independent of rendering engines.
-- **Quality Assurance & Security by Design:** Automated unit/integration suites (`Jest`, `Supertest`, `JUnit`, `unittest`), parameterized SQL without ORM blind spots, `HttpOnly` JWT RBAC flows, and perceptual hashing (`dHash`) moderation pipelines.
-- **Agentic & Multi-Agent Engineering (Active R&D):** Designing orchestrated multi-agent pipelines, browser-executable interactive runtimes (WASM / WebGL), and self-verifying engineering systems where AI acts as a bounded subsystem—not a replacement for software engineering rigor.
+> **Ingeniería más allá de redactar prompts:** Hoy cualquiera puede pedirle un fragmento de código a un modelo de IA; **la Ingeniería de Software formal diseña arquitecturas deterministas, especificaciones verificables (`SRS`, `SAD`, `STP`), compiladores, transacciones relacionales atómicas y flujos multiagente controlados** capaces de sostenerse en producción.
 
 ---
 
-## Featured Engineering Case Studies
+## Filosofía de Ingeniería
 
-| Project | Domain & Architecture | Core Engineering Challenges Solved | Stack |
+Mi trabajo conecta **fundamentos formales de ciencias de la computación** con el **desarrollo integral de productos web, móviles e interactivos**:
+
+- **Arquitectura y Diseño Formal Primero:** Arquitectura Limpia por capas, MVVM con `StateFlow` unidireccional, modelado C4, contratos OpenAPI y decisiones arquitectónicas documentadas (ADRs) antes de escribir código.
+- **Sistemas e Internals de Lenguajes:** Análisis léxico, construcción de AST, análisis semántico, generación de bytecode propio, máquinas virtuales de pila y bucles de simulación determinista a `60 Hz` desacoplados del motor gráfico.
+- **Calidad de Software (QA) y Seguridad por Diseño:** Suites automatizadas de pruebas unitarias y de integración (`Jest`, `Supertest`, `JUnit`, `unittest`), SQL parametrizado sin puntos ciegos de ORMs, autenticación RBAC con cookies `HttpOnly` JWT y pipelines de moderación con hashing perceptual (`dHash`).
+- **Ingeniería Agéntica y Sistemas Multiagente (I+D Activo):** Diseño de arquitecturas orquestadas con múltiples agentes, ejecución interactiva en navegador (WASM / WebGL) y sistemas autoverificables donde la IA opera como un subsistema acotado y auditable, nunca como sustituto del rigor ingenieril.
+
+---
+
+## Casos de Estudio de Ingeniería Destacados
+
+| Proyecto | Dominio y Arquitectura | Retos de Ingeniería Resueltos | Stack |
 | :--- | :--- | :--- | :--- |
-| **[Mural Maz Lince](https://github.com/devHamialco/MuralMazLince)** | **Full-Stack PWA & Hybrid Moderation Platform**<br/>Modular Monolith + Formal `SRS`/`SAD`/`STP` | Multi-role `HttpOnly` JWT auth, 12-table parameterized PostgreSQL schema, privacy-preserving server-side contact routing, hybrid moderation (`dHash` 64-bit perceptual duplicate detection + Cloud Vision), multi-stage Docker deployment. | `React 18` `Node.js` `Express` `PostgreSQL 15` `Docker` `Jest` |
-| **[Avellana](https://github.com/devHamialco/Avellana)** | **Programming Language, Compiler & Stack VM**<br/>5-Stage Compilation Pipeline + Desktop IDE | Regex indentation-aware Lexer, recursive Parser & AST builder, Semantic type/scope analyzer, custom intermediate Bytecode generator, and stack-based Virtual Machine integrated with a custom IDE. | `Python` `Compilers` `AST` `Bytecode VM` `Tkinter` |
-| **[Shoppiapp](https://github.com/devHamialco/Shoppiapp)** | **Native Mobile Commerce Platform**<br/>Clean MVVM + Unidirectional `StateFlow` | Multi-account relational SQLite (`v1→v4` schema migrations) with atomic checkout transactions, integer-cent monetary precision, salted credential hashing, coupon rule engine, and Nominatim/CARTO map geocoding. | `Kotlin` `Jetpack Compose` `SQLite` `Coroutines` `JUnit 4` |
-| **[ORIVEX: Protocolo de Retorno](https://github.com/devHamialco/Orivex-Protocolo-de-retorno)** | **Desktop Arcade Simulation**<br/>Strict Clean Layered Architecture | Framework-agnostic `60 Hz` deterministic simulation domain decoupled from rendering, polar orbital kinematics, real-time tactical subsystems, `-16.0 dBFS` normalized audio pipeline, and standalone PyInstaller packaging. | `Python 3.12` `Pygame` `NumPy` `FFmpeg` `unittest` |
-| **[ECLIPSE](https://github.com/devHamialco/Eclipse)** & **[Señor Redención](https://github.com/devHamialco/Sr.Redencion)** | **Native & Engine Mobile Game Systems**<br/>`deltaTime` Canvas Simulation & Procedural 2D | **ECLIPSE:** Zero-engine 60 FPS polar-coordinate physics on Jetpack Compose `Canvas` + hardware `TextureView`.<br/>**Sr. Redención:** Constraint-based 6-channel procedural level generator, accelerometer controls & node-pooling in Godot 4.6. | `Kotlin` `Compose Canvas` `Godot 4.6` `GDScript` `Android` |
-| **[MYR2D2](https://github.com/devHamialco/MYR2D2)** & **[EyMV](https://github.com/devHamialco/EyMV)** | **Deterministic Automation & 3D Web Graphics**<br/>Local Event State-Machine & WebGL | **MYR2D2:** Zero-API local WhatsApp assistant powered by deterministic regex state machines & Pomodoro/cron schedulers.<br/>**EyMV:** Interactive 3D virtual environments on the web powered by `Three.js` & WebSockets. | `Node.js` `Three.js` `WebSockets` `Vite` |
+| **[Mural Maz Lince](https://github.com/devHamialco/MuralMazLince)** | **PWA Full-Stack y Moderación Híbrida**<br/>Monolito Modular + `SRS`/`SAD`/`STP` formales | Autenticación `HttpOnly` JWT multi-rol, esquema PostgreSQL de 12 tablas con SQL parametrizado, enrutamiento privado de contacto en servidor, moderación híbrida (`dHash` perceptual de 64 bits + Cloud Vision) y despliegue Docker multi-stage. | `React 18` `Node.js` `Express` `PostgreSQL 15` `Docker` `Jest` |
+| **[Avellana](https://github.com/devHamialco/Avellana)** | **Lenguaje de Programación, Compilador y VM**<br/>Pipeline de Compilación en 5 Etapas + IDE | Lexer sensible a indentación con regex, Parser recursivo constructor de AST, Analizador Semántico de tipos/alcance, generador de Bytecode intermedio propio y Máquina Virtual de pila integrada con un IDE de escritorio. | `Python` `Compiladores` `AST` `Bytecode VM` `Tkinter` |
+| **[Shoppiapp](https://github.com/devHamialco/Shoppiapp)** | **Plataforma Móvil Nativa de Comercio**<br/>MVVM Limpio + `StateFlow` Unidireccional | SQLite relacional multicuenta (migraciones `v1→v4`) con transacciones atómicas de checkout, precisión monetaria en centavos enteros, hashing de credenciales con salt, motor de reglas de cupones y geocodificación con mapas Nominatim/CARTO. | `Kotlin` `Jetpack Compose` `SQLite` `Coroutines` `JUnit 4` |
+| **[ORIVEX: Protocolo de Retorno](https://github.com/devHamialco/Orivex-Protocolo-de-retorno)** | **Simulación Arcade de Escritorio**<br/>Arquitectura Limpia Estricta por Capas | Dominio de simulación determinista a `60 Hz` independiente del renderizado, cinemática orbital polar, subsistemas tácticos en tiempo real, pipeline de audio normalizado a `-16.0 dBFS` y empaquetado standalone con PyInstaller. | `Python 3.12` `Pygame` `NumPy` `FFmpeg` `unittest` |
+| **[ECLIPSE](https://github.com/devHamialco/Eclipse)** & **[Señor Redención](https://github.com/devHamialco/Sr.Redencion)** | **Sistemas de Videojuegos Móviles Nativos y en Motor**<br/>Simulación `Canvas` con `deltaTime` y 2D Procedimental | **ECLIPSE:** Físicas en coordenadas polares a 60 FPS sobre `Canvas` de Jetpack Compose sin motores externos + `TextureView` por hardware.<br/>**Sr. Redención:** Generador procedimental de niveles en 6 canales con reglas de validación, control por acelerómetro y reciclaje de nodos en Godot 4.6. | `Kotlin` `Compose Canvas` `Godot 4.6` `GDScript` `Android` |
+| **[MYR2D2](https://github.com/devHamialco/MYR2D2)** & **[EyMV](https://github.com/devHamialco/EyMV)** | **Automatización Determinista y Gráficos 3D Web**<br/>Máquina de Estados Local y WebGL | **MYR2D2:** Asistente local de WhatsApp sin APIs externas, impulsado por máquinas de estado deterministas con expresiones regulares y planificadores Pomodoro/cron.<br/>**EyMV:** Entornos y mundos virtuales 3D interactivos en navegador con `Three.js` y WebSockets. | `Node.js` `Three.js` `WebSockets` `Vite` |
 
 ---
 
-## Technical Matrix & Academic Foundation
+## Matriz Técnica y Base Académica
 
-Backed by an institutional engineering curriculum spanning **Operating Systems, Computer Architecture, Applied Electronics & Robotics, Networks I–II, Software Engineering I–III, Software Quality Assurance (10/10), Language Processors, Intelligent Systems, 3D Graphics Programming, Image Recognition, Business Intelligence (10/10), and Information Security**:
+Respaldada por un plan de estudios universitario de Ingeniería de Software que abarca **Sistemas Operativos, Arquitectura de Computadoras, Electrónica y Robótica Aplicada, Redes I–II, Ingeniería de Software I–III, Calidad de Software (10/10), Procesadores de Lenguaje, Sistemas Inteligentes, Programación Gráfica en 3D, Reconocimiento de Imágenes, Desarrollo de Inteligencia de Negocios (10/10) y Seguridad Informática**:
 
 ```text
-Languages & Compilers   :: Python • Kotlin • JavaScript (ES2024+) • GDScript • SQL • Lexers / AST / Stack VMs
-Web & Backend Systems   :: React 18 • Vite • Node.js • Express • REST / OpenAPI • WebSockets • Three.js (3D/WebGL)
-Mobile & Game Systems   :: Android SDK • Jetpack Compose • Godot Engine 4 (2D/3D) • Pygame • Procedural Generation
-Data & Infrastructure   :: PostgreSQL • SQLite (Migrations & Atomic Transactions) • Docker (Multi-Stage) • Linux • Git
-QA & Software Lifecycle :: SRS / SAD / DDC / PMP / STP • Jest & Supertest • JUnit • unittest • CI/CD & Code Quality
+Lenguajes y Compiladores :: Python • Kotlin • JavaScript (ES2024+) • GDScript • SQL • Lexers / AST / Stack VMs
+Sistemas Web y Backend   :: React 18 • Vite • Node.js • Express • REST / OpenAPI • WebSockets • Three.js (3D/WebGL)
+Móvil y Videojuegos      :: Android SDK • Jetpack Compose • Godot Engine 4 (2D/3D) • Pygame • Generación Procedimental
+Datos e Infraestructura  :: PostgreSQL • SQLite (Migraciones y Transacciones Atómicas) • Docker (Multi-Stage) • Linux • Git
+QA y Ciclo de Vida       :: SRS / SAD / DDC / PMP / STP • Jest & Supertest • JUnit • unittest • CI/CD & Calidad de Código
 ```
 
 ---
 
-## Current Engineering Roadmap
+## Roadmap Actual de Ingeniería
 
-I am currently architecting an **Interactive Engineering Showcase & Multi-Agent Portfolio Platform** featuring:
-1. **Multi-Agent Technical Orchestration:** Specialized agents verifying architectural artifacts, code telemetry, and project documentation with deterministic guardrails.
-2. **Zero-Install Interactive Execution:** Bringing desktop/mobile simulations and compiler pipelines (such as *Avellana* and *ORIVEX*) directly into the browser via WebAssembly / interactive sandboxes so engineers and recruiters can test systems live.
-3. **Full Lifecycle Traceability & Headless Admin Engine:** Connecting live software products with their underlying engineering artifacts (`PRD`, `TRD`, `SAD`, database schemas, and QA test reports) managed through an authenticated control plane.
+Actualmente estoy diseñando y desarrollando una **Plataforma Interactiva de Portafolio e Ingeniería Multiagente** que integra:
+1. **Orquestación Técnica Multiagente:** Agentes especializados para auditar artefactos arquitectónicos, telemetría de código y documentación técnica bajo límites deterministas.
+2. **Ejecución Interactiva sin Instalación:** Llevando simulaciones de escritorio/móvil y pipelines de compilación (como *Avellana* y *ORIVEX*) directamente al navegador mediante sandboxes interactivos / WebAssembly para pruebas en vivo.
+3. **Trazabilidad Completa del Ciclo de Vida y Panel Administrativo:** Vinculando productos funcionales con sus artefactos reales de ingeniería (`PRD`, `TRD`, `SAD`, esquemas relacionales y reportes de QA) gestionados desde un plano de control autenticado.
 
 ---
 
 <details>
-<summary><b>🇲🇽 Leer versión en Español — Perfil de Ingeniería de Software</b></summary>
+<summary><b>🌐 Read English Version — Software Engineering Profile</b></summary>
 
 <br />
 
-### Hola, soy **Miriam Alanis** (`@devHamialco`)
+### Hi, I'm **Miriam Alanis** (`@devHamialco`)
 
-Estudiante de **Ingeniería de Software** (Área de Acentuación en *Desarrollo de Productos de Software Comercial y de Entretenimiento*) en la **Universidad Autónoma de Occidente (UAdeO)**, Mazatlán, Sinaloa, México.
+**Software Engineering Undergraduate** specializing in **Commercial & Entertainment Software Products** at *Universidad Autónoma de Occidente (UAdeO)*, Mazatlán, Sinaloa, Mexico.
 
-#### Mi enfoque como Ingeniera de Software
-Hoy cualquiera puede redactar un prompt; el verdadero valor de la **Ingeniería de Software formal** radica en diseñar **arquitecturas limpias y mantenibles, especificaciones técnicas verificables (`SRS`, `SAD`, `STP`), compiladores, transacciones atómicas, seguridad por diseño y sistemas multiagente con límites deterministas**.
+#### Engineering Philosophy
+Anyone can ask an LLM to generate a code snippet; **formal Software Engineering designs deterministic architectures, verifiable specifications (`SRS`, `SAD`, `STP`), compilers, atomic relational transactions, security-by-design, and bounded multi-agent workflows** built for real-world reliability.
 
-#### Proyectos Destacados
-- **[Mural Maz Lince](https://github.com/devHamialco/MuralMazLince):** Plataforma PWA Full-Stack para la comunidad universitaria con autenticación `HttpOnly` JWT por roles, PostgreSQL parametrizado (12 tablas), protección de privacidad en canales de contacto, moderación híbrida con IA + hashing perceptual `dHash` (64 bits), suite de pruebas con Jest/Supertest y despliegue Docker multi-stage.
-- **[Avellana](https://github.com/devHamialco/Avellana):** Lenguaje de programación en español con arquitectura de compilación completa: Analizador Léxico sensible a indentación, Parser/AST, Analizador Semántico, generación de Bytecode propio, Máquina Virtual de pila e IDE de escritorio integrado.
-- **[Shoppiapp](https://github.com/devHamialco/Shoppiapp):** Plataforma móvil nativa en Android (`Kotlin` + `Jetpack Compose`) bajo arquitectura MVVM y `StateFlow`, con SQLite transaccional multicuenta (migraciones `v1→v4`), precisión monetaria en centavos enteros, motor de cupones y geocodificación con mapas OpenStreetMap/CARTO.
-- **[ORIVEX: Protocolo de Retorno](https://github.com/devHamialco/Orivex-Protocolo-de-retorno):** Simulación arcade 2D de escritorio en Python construida con Arquitectura Limpia por capas (núcleo de dominio determinista a `60 Hz` desacoplado de Pygame), micro-retos tácticos en tiempo real y pipeline de audio normalizado a `-16.0 dBFS`.
-- **[ECLIPSE](https://github.com/devHamialco/Eclipse) & [Señor Redención](https://github.com/devHamialco/Sr.Redencion):** Desarrollo móvil nativo con físicas polares sobre `Canvas` en Jetpack Compose sin motores externos (*ECLIPSE*) y generación procedimental de niveles con control por acelerómetro en Godot 4.6 (*Señor Redención*).
+#### Featured Engineering Case Studies
+- **[Mural Maz Lince](https://github.com/devHamialco/MuralMazLince):** Full-Stack campus PWA featuring multi-role `HttpOnly` JWT auth, a 12-table parameterized PostgreSQL schema, privacy-preserving server-side contact routing, hybrid AI + 64-bit perceptual `dHash` moderation, Jest/Supertest suites, and multi-stage Docker deployment.
+- **[Avellana](https://github.com/devHamialco/Avellana):** Custom Spanish-syntax programming language with a complete 5-stage compilation architecture: indentation-aware Lexer, recursive AST Parser, Semantic type/scope analyzer, custom Bytecode generator, stack-based Virtual Machine, and integrated desktop IDE.
+- **[Shoppiapp](https://github.com/devHamialco/Shoppiapp):** Native Android commerce app (`Kotlin` + `Jetpack Compose`) built on Clean MVVM & unidirectional `StateFlow`, featuring multi-account transactional SQLite (`v1→v4` migrations), integer-cent monetary precision, coupon engine, and OpenStreetMap/CARTO geocoding.
+- **[ORIVEX: Protocolo de Retorno](https://github.com/devHamialco/Orivex-Protocolo-de-retorno):** Python desktop arcade simulation engineered with strict Clean Layered Architecture (`60 Hz` deterministic simulation domain decoupled from Pygame), real-time tactical subsystems, and a `-16.0 dBFS` normalized audio pipeline.
+- **[ECLIPSE](https://github.com/devHamialco/Eclipse) & [Señor Redención](https://github.com/devHamialco/Sr.Redencion):** Zero-engine 60 FPS polar-coordinate simulation on Jetpack Compose `Canvas` (*ECLIPSE*) and constraint-based 6-channel procedural level generation with accelerometer physics in Godot 4.6 (*Señor Redención*).
+- **[MYR2D2](https://github.com/devHamialco/MYR2D2) & [EyMV](https://github.com/devHamialco/EyMV):** Zero-API deterministic regex state-machine WhatsApp assistant in Node.js (*MYR2D2*) and interactive WebGL/Three.js 3D virtual environments (*EyMV*).
 
-#### Contacto Profesional
-- **Correo:** [dev.hamialco@gmail.com](mailto:dev.hamialco@gmail.com)
-- **Ubicación:** Mazatlán, Sinaloa, México
+#### Contact
+- **Email:** [dev.hamialco@gmail.com](mailto:dev.hamialco@gmail.com)
+- **Location:** Mazatlán, Sinaloa, Mexico
 
 </details>
